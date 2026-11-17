@@ -5,12 +5,16 @@ function Navbar() {
 
     return (
 
-    <Button component={Link} to='/ProyectosDestacados' sx={{color: '#ffff'}}>Proyectos</Button>
-    
-        
+        <Box>
+            <Button component={Link} to='/ProyectosDestacados' sx={{ color: '#ffff' }}>Proyectos</Button>
+        </Box>
 
 
-  )
+
+
+
+
+    )
 }
 
 export default Navbar
