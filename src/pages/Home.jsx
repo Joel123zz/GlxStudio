@@ -12,6 +12,7 @@ function Home() {
       <Hero />
       <SobreMi />
       <ProyectosDestacados />
+      
     </>
   )
 }
