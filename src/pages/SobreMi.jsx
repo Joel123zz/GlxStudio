@@ -5,8 +5,9 @@ function SobreMi() {
     <Box
       sx={{
         minHeight: '520px',
-        backgroundColor: '#f7f7ff',
-        py: 6
+        backgroundColor: 'rgb(230, 230, 248)',
+        py: 6,
+        boxShadow: '0px 20px 20px rgb(230, 230, 248)',
       }}
     >
 
