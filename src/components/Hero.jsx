@@ -23,13 +23,15 @@ function Hero() {
 
             }}>
                 <Box sx={{
-
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
                 }}>
                     <Typography sx={{
                         color: '#fff',
                         fontSize: '200px',
                         fontWeight: 'bold',
-
                         "&:hover": {
                             textShadow: '0 0 20px rgba(181, 135, 246, 0.41)',
                             
@@ -44,6 +46,22 @@ function Hero() {
                             Studio
                         </Typography>
                     </Typography>
+
+                    <Typography sx={{
+                        color: '#fff',
+                        fontSize: '60px',
+                        fontWeight: 'bold',
+                        fontFamily: 'times new roman',
+
+                        "&:hover": {
+                            textShadow: '0 0 20px rgba(181, 135, 246, 0.41)',
+                            
+                        }
+
+                    }}>
+                        Dibujando tus sueños
+                    </Typography>
+
                 </Box>
 
             </Container>
