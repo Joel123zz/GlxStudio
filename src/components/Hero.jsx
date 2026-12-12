@@ -48,18 +48,19 @@ function Hero() {
                     </Typography>
 
                     <Typography sx={{
-                        color: '#fff',
+                        color: '#ffffff8c',
                         fontSize: '60px',
                         fontWeight: 'bold',
                         fontFamily: 'times new roman',
 
                         "&:hover": {
                             textShadow: '0 0 20px rgba(181, 135, 246, 0.41)',
+                            color: '#ffffffd0',
                             
                         }
 
                     }}>
-                        Dibujando tus sueños
+                        Modelando tus sueños
                     </Typography>
 
                 </Box>

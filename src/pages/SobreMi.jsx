@@ -21,13 +21,13 @@ function SobreMi() {
 
         <Box sx={{
           width: '50%',
-          height: '300px',
+          height: '500px',
           backgroundColor: '#7c4dff',
           display: 'flex',
           borderRadius: '10px',
-          backgroundImage: `url(public/tarjeta1.png)`,
+          backgroundImage: `url(src/assets/icon1alt.png)`,
           backgroundSize: 'cover',
-          backgroundPosition: 'bottom',
+          backgroundPosition: 'center',
           backgroundRepeat: 'no-repeat',
           boxShadow: '0px 10px 20px rgba(29, 29, 31, 0.3)',
           margin: '30px 0px'
@@ -73,7 +73,7 @@ function SobreMi() {
             color: '#352b66',
             fontSize: '20px',
           }}>
-            Un artista digital apasionado por crear ilustraciones y diseños que transmitan emociones y cuenten historias. Mi objetivo es dar vida a tus ideas y convertirlas en obras de arte únicas y personalizadas.
+            Un artista digital y Programador de Paginas Web apasionado por crear ilustraciones y diseños que transmitan emociones. Mi objetivo es dar vida a tus ideas y convertirlas en obras de arte únicas y personalizadas.
 
           </Typography>
 
