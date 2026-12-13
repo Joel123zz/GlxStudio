@@ -39,7 +39,7 @@ function Navbar() {
                 </Box>
 
                 <Box>
-                    <Button component={Link} to='/' sx={{
+                    <Button component={Link} to='../components/Hero' sx={{
                         color: '#fff',
                         borderRadius: '30px',
 
@@ -48,7 +48,7 @@ function Navbar() {
                             color: 'black',
                         }
                     }}>Inicio</Button>
-                    <Button component={Link} to='/servicios' sx={{
+                    <Button component={Link} to='/SobreMi' sx={{
                         color: '#fff',
                         borderRadius: '30px',
 

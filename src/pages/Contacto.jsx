@@ -1,4 +1,4 @@
-import { Box, Container, Typography, Button, Link, Input } from "@mui/material"
+import { Box, Container, Typography, Button, Link, Input,} from "@mui/material"
 
 function Contacto() {
   return (
@@ -111,7 +111,7 @@ function Contacto() {
 
             </Typography>
 
-            <Button component={Link} to='/contacto' variant='outlined'
+            <Button href="https://vgen.co/Noctis_Art" variant='contained'
               sx={{
                 borderRadius: '30px',
                 border: '1px solid rgb(135, 246, 154)',

@@ -239,7 +239,7 @@ function Software() {
 
                     <Box>
 
-                        <Button component={Link} to='/contacto' variant='outlined'
+                        <Button component={Link} to='/Software2' variant='outlined'
                             sx={{
                                 borderRadius: '30px',
                                 border: '1px solid rgb(181, 135, 246)',

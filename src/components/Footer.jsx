@@ -8,7 +8,7 @@ function Footer() {
         <Box
             sx={{
                 minHeight: '150px',
-                backgroundColor: 'rgb(255, 255, 255)',
+                backgroundColor: 'rgb(19, 12, 50)',
                 py: 6,
             }}
         >
@@ -19,32 +19,50 @@ function Footer() {
                 <Box sx={{
                     width: '100%',
                     display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-evenly',
                 }}>
 
                     <Box sx={{
                         width: '33%',
                     }}>
 
-                        <Typography>
-                            GlxStudio
+                        <Typography variant='span' sx={{
+                            fontWeight: '',
+                            fontFamily: 'Times New Roman',
+                            fontSize: '3rem',
+                            color: 'white',
+                        }}>
+                            Glx
+                            <Typography variant='span' sx={{
+                                fontWeight: '',
+                                fontFamily: 'Times New Roman',
+                                fontSize: '3rem',
+                                color: 'rgb(181, 135, 246)',
+                            }}>
+                                Studio
+                            </Typography>
+
                         </Typography>
 
+
+
                     </Box>
 
                     <Box sx={{
                         width: '33%',
                         display: 'flex',
-                        gap: '0.3rem',
+                        gap: '1.5rem',
                     }}>
 
                         <Box sx={{
-                            backgroundColor: 'rgb(71, 56, 138)',
+                            backgroundColor: 'rgba(71, 56, 138, 0)',
                             padding: '20px',
-                            width: '20%',
+                            width: '2rem',
                             height: '6vh',
                             display: 'flex',
                             justifyContent: 'flex-end',
-                            backgroundImage: `url(src/assets/gato.png)`,
+                            backgroundImage: `url(src/assets/instagram.png)`,
                             backgroundSize: 'cover',
                             backgroundPosition: 'center',
                             backgroundRepeat: 'no-repeat',
@@ -52,13 +70,13 @@ function Footer() {
                         </Box>
 
                         <Box sx={{
-                            backgroundColor: 'rgb(71, 56, 138)',
+                            backgroundColor: 'rgba(71, 56, 138, 0)',
                             padding: '20px',
-                            width: '20%',
+                            width: '2rem',
                             height: '6vh',
                             display: 'flex',
                             justifyContent: 'flex-end',
-                            backgroundImage: `url(src/assets/gato.png)`,
+                            backgroundImage: `url(src/assets/X.png)`,
                             backgroundSize: 'cover',
                             backgroundPosition: 'center',
                             backgroundRepeat: 'no-repeat',
@@ -66,13 +84,13 @@ function Footer() {
                         </Box>
 
                         <Box sx={{
-                            backgroundColor: 'rgb(71, 56, 138)',
+                            backgroundColor: 'rgba(71, 56, 138, 0)',
                             padding: '20px',
-                            width: '20%',
+                            width: '2rem',
                             height: '6vh',
                             display: 'flex',
                             justifyContent: 'flex-end',
-                            backgroundImage: `url(src/assets/gato.png)`,
+                            backgroundImage: `url(src/assets/youtube.png)`,
                             backgroundSize: 'cover',
                             backgroundPosition: 'center',
                             backgroundRepeat: 'no-repeat',
@@ -80,13 +98,13 @@ function Footer() {
                         </Box>
 
                         <Box sx={{
-                            backgroundColor: 'rgb(71, 56, 138)',
+                            backgroundColor: 'rgba(71, 56, 138, 0)',
                             padding: '20px',
-                            width: '20%',
+                            width: '2rem',
                             height: '6vh',
                             display: 'flex',
                             justifyContent: 'flex-end',
-                            backgroundImage: `url(src/assets/gato.png)`,
+                            backgroundImage: `url(src/assets/pinterest.png)`,
                             backgroundSize: 'cover',
                             backgroundPosition: 'center',
                             backgroundRepeat: 'no-repeat',
@@ -100,7 +118,11 @@ function Footer() {
                         width: '33%',
                     }}>
 
-                        <Typography>
+                        <Typography sx={{
+                            fontWeight: '',
+                            fontFamily: 'Times New Roman',
+                            color: 'white',
+                        }}>
                             © 2026 GlxStudio. Todos los derechos reservados.
                         </Typography>
 
