@@ -1,4 +1,5 @@
 import { Box, Container, Toolbar, Typography } from '@mui/material'
+
 import icon1alt from '../assets/icon1alt.png'
 import lapiz from '../assets/lapiz.png'
 import pc from '../assets/pc.png'
@@ -19,7 +20,7 @@ function ElementoLista({ imagen, texto }) {
             <Box sx={{
                 width: '40px',
                 height: '40px',
-                flexShrink: 0, 
+                flexShrink: 0,
                 backgroundColor: '#2c19618a',
                 borderRadius: '10%',
                 backgroundImage: `url(${imagen})`,
@@ -95,7 +96,7 @@ function SobreMi2() {
                     <Box sx={{
                         width: { xs: 'min(65vw, 220px)', sm: 'min(100%, 260px)', md: '220px', lg: '300px' },
                         maxWidth: '100%',
-                        aspectRatio: '1 / 1', 
+                        aspectRatio: '1 / 1',
                         backgroundColor: '#7c4dff',
                         borderRadius: '50%',
                         backgroundImage: `url(${icon1alt})`,
