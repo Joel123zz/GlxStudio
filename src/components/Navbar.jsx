@@ -88,24 +88,7 @@ function Navbar() {
                             color: 'black',
                         }
                     }}>Ilustraciones</Button>
-                    <Button component={Link} to='/proyectos' sx={{
-                        color: '#fff',
-                        borderRadius: '30px',
-
-                        "&:hover": {
-                            backgroundColor: 'rgb(181, 135, 246)',
-                            color: 'black',
-                        }
-                    }}>Software</Button>
-                    <Button component={Link} to='/tecnologias' sx={{
-                        color: '#fff',
-                        borderRadius: '30px',
-
-                        "&:hover": {
-                            backgroundColor: 'rgb(181, 135, 246)',
-                            color: 'black',
-                        }
-                    }}>Comentarios</Button>
+                    
                 </Box>
 
                 <Box sx={{ display: { xs: 'none', md: 'block' } }}>
