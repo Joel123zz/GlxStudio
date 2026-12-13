@@ -4,8 +4,7 @@ import SobreMi from './SobreMi'
 import ProyectosDestacados from './ProyectosDestacados'
 import Software from './Software'
 import Comentarios from './Comentarios'
-import Contacto from './Contacto'
-import Footer from '../components/Footer'
+
 
 
 
@@ -18,8 +17,6 @@ function Home() {
       <ProyectosDestacados />
       <Software />
       <Comentarios />
-      <Contacto />
-      <Footer />
     </>
   )
 }

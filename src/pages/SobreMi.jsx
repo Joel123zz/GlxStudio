@@ -1,4 +1,5 @@
-import { Box, Container, Typography, Button, Link } from "@mui/material"
+import { Box, Container, Typography, Button, } from "@mui/material"
+import { Link } from 'react-router-dom'
 
 function SobreMi() {
   return (
@@ -80,8 +81,7 @@ function SobreMi() {
           <Box sx={{
             py: 2,
           }}>
-            <Button component={Link} to='/contacto' variant='outlined'
-              sx={{
+            <Button component={Link} to='/SobreMi2' sx={{
                 borderRadius: '30px',
                 border: '1px solid rgb(181, 135, 246)',
                 backgroundColor: 'transparent',
@@ -93,7 +93,7 @@ function SobreMi() {
                 }
 
               }}>
-              Hablemos
+              Conozcamonos
             </Button>
           </Box>
 
