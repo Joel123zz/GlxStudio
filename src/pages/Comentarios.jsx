@@ -9,7 +9,7 @@ function Comentarios() {
             sx={{
                 minHeight: '290px',
                 backgroundColor: 'rgb(255, 255, 255)',
-                py: 2,
+                py: 10,
                 boxShadow: '0px 20px 20px rgb(230, 230, 248)',
             }}
         >
@@ -24,7 +24,7 @@ function Comentarios() {
                     flexDirection: 'column',
                     justifyContent: 'center',
                     alignItems: 'center',
-                    py: 4,
+                    
                 }}>
                     <Typography sx={{
                         color: '#352b66',
