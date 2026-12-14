@@ -1,16 +1,18 @@
-import { AppBar, Box, Button, Container, Toolbar, Typography } from '@mui/material'
-import { Link } from 'react-router-dom'
+import { Box, Container, Typography } from '@mui/material'
+import gato from '../assets/gato.png'
 
 function Hero() {
 
     return (
         <Box sx={{
             width: '100%',
-            minHeight: '100vh',
+            minHeight: '100svh',
+            boxSizing: 'border-box',
+            py: { xs: 4, md: 0 },
             backgroundColor: '#7c4dff',
             display: 'flex',
             alignItems: 'center',
-            backgroundImage: `url(src/assets/gato.png)`,
+            backgroundImage: `url(${gato})`,
             backgroundSize: 'cover',
             backgroundPosition: 'bottom',
             backgroundRepeat: 'no-repeat',
@@ -27,20 +29,24 @@ function Hero() {
                     flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
+                    width: '100%',
+                    minWidth: 0,
+                    textAlign: 'center',
                 }}>
-                    <Typography sx={{
+                    <Typography component='h1' sx={{
                         color: '#fff',
-                        fontSize: '200px',
+                        fontSize: 'clamp(2rem, 15vw, 12.5rem)',
+                        overflowWrap: 'anywhere',
                         fontWeight: 'bold',
                         "&:hover": {
                             textShadow: '0 0 20px rgba(181, 135, 246, 0.41)',
-                            
+
                         }
                     }}>
                         Glx
-                        <Typography variant='span' sx={{
+                        <Typography component='span' sx={{
                             color: 'rgb(181, 135, 246)',
-                            fontSize: '200px',
+                            fontSize: 'inherit',
                             fontWeight: 'bold',
                         }}>
                             Studio
@@ -49,14 +55,15 @@ function Hero() {
 
                     <Typography sx={{
                         color: '#ffffff8c',
-                        fontSize: '60px',
+                        fontSize: 'clamp(1.25rem, 4.2vw, 3.75rem)',
+                        overflowWrap: 'anywhere',
                         fontWeight: 'bold',
                         fontFamily: 'times new roman',
 
                         "&:hover": {
                             textShadow: '0 0 20px rgba(181, 135, 246, 0.41)',
                             color: '#ffffffd0',
-                            
+
                         }
 
                     }}>

@@ -1,4 +1,5 @@
 import { Box, Container, Typography, Button, Link, Input,} from "@mui/material"
+import gato from '../assets/gato.png'
 
 function Contacto() {
   return (
@@ -7,7 +8,7 @@ function Contacto() {
       sx={{
         minHeight: '350px',
         backgroundColor: 'rgb(230, 230, 248)',
-        py: 6,
+        py: { xs: 4, sm: 5, md: 6 },
       }}
     >
 
@@ -16,25 +17,32 @@ function Contacto() {
 
         <Box sx={{
           backgroundColor: 'rgb(71, 56, 138)',
-          padding: '20px',
+          padding: { xs: '16px', sm: '24px', md: '20px' },
           borderRadius: '30px',
           width: '100%',
+          boxSizing: 'border-box',
           display: 'flex',
-          justifyContent: 'flex-end',
-          backgroundImage: `url(src/assets/gato.png)`,
+          flexDirection: { xs: 'column', md: 'row' },
+          justifyContent: { xs: 'center', md: 'flex-end' },
+          alignItems: { xs: 'center', md: 'stretch' },
+          gap: { xs: 3, md: 0 },
+          backgroundImage: `url(${gato})`,
           backgroundSize: 'cover',
-          backgroundPosition: 'center',
+          backgroundPosition: { xs: 'right center', md: 'center' },
           backgroundRepeat: 'no-repeat',
 
         }}>
 
           <Box sx={{
-            width: '33%',
+            width: { xs: '100%', md: '33%' },
+            minWidth: 0,
+            textAlign: { xs: 'center', md: 'left' },
           }}>
 
             <Box sx={{
               display: 'flex',
               alignItems: 'center',
+              justifyContent: { xs: 'center', md: 'flex-start' },
             }}>
 
               <Typography sx={{
@@ -50,7 +58,8 @@ function Contacto() {
               <Box sx={{
                 backgroundColor: '#ffffff94',
                 width: '3rem',
-                height: '0.3vh',
+                height: '3px',
+                flexShrink: 0,
               }}>
 
               </Box>
@@ -62,8 +71,8 @@ function Contacto() {
 
               <Typography sx={{
                 color: '#ffffff',
-                fontWeight: 'Bold',
-                fontSize: '2rem',
+                fontWeight: 'bold',
+                fontSize: { xs: '1.5rem', sm: '1.75rem', md: '2rem' },
                 margin: '0.5rem',
               }}>
                 Hablemos sobre tu proximo proyecto
@@ -89,21 +98,25 @@ function Contacto() {
           <Box sx={{
             display: 'flex',
             flexDirection: 'column',
-            width: '33%',
+            width: { xs: '100%', md: '33%' },
+            minWidth: 0,
+            textAlign: 'center',
             alignItems: 'center',
             justifyContent: 'center',
           }}>
 
-            <Typography variant="span" sx={{
+            <Typography component="span" sx={{
               color: '#ffffff',
-              fontWeight: 'Bold',
-              fontSize: '2rem',
+              fontWeight: 'bold',
+              fontSize: { xs: '1.5rem', sm: '1.75rem', md: '2rem' },
               margin: '0.5rem',
             }}>
               Contactame via {" "}
 
-              <Typography variant="span" sx={{
+              <Typography component="span" sx={{
                 color: 'rgb(135, 246, 154)',
+                fontSize: 'inherit',
+                fontWeight: 'inherit',
                 textShadow: ' 0 0 5px rgb(135, 246, 154)'
               }}>
                 VGEN

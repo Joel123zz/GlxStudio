@@ -1,5 +1,8 @@
-import { AppBar, Box, Button, Container, Toolbar, Typography } from '@mui/material'
-import { Link } from 'react-router-dom'
+import { Box, Container, Typography } from '@mui/material'
+import instagram from '../assets/instagram.png'
+import X from '../assets/X.png'
+import youtube from '../assets/youtube.png'
+import pinterest from '../assets/pinterest.png'
 
 function Footer() {
 
@@ -9,7 +12,7 @@ function Footer() {
             sx={{
                 minHeight: '150px',
                 backgroundColor: 'rgb(19, 12, 50)',
-                py: 6,
+                py: { xs: 4, md: 6 },
             }}
         >
 
@@ -21,23 +24,24 @@ function Footer() {
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'space-evenly',
+                    flexDirection: { xs: 'column', md: 'row' },
+                    gap: { xs: 3, md: 0 },
                 }}>
 
                     <Box sx={{
-                        width: '33%',
+                        width: { xs: '100%', md: '33%' },
+                        textAlign: { xs: 'center', md: 'left' },
                     }}>
 
-                        <Typography variant='span' sx={{
-                            fontWeight: '',
+                        <Typography component='span' sx={{
                             fontFamily: 'Times New Roman',
-                            fontSize: '3rem',
+                            fontSize: { xs: '2rem', sm: '2.5rem', md: '3rem' },
                             color: 'white',
                         }}>
                             Glx
-                            <Typography variant='span' sx={{
-                                fontWeight: '',
+                            <Typography component='span' sx={{
                                 fontFamily: 'Times New Roman',
-                                fontSize: '3rem',
+                                fontSize: 'inherit',
                                 color: 'rgb(181, 135, 246)',
                             }}>
                                 Studio
@@ -50,20 +54,22 @@ function Footer() {
                     </Box>
 
                     <Box sx={{
-                        width: '33%',
+                        width: { xs: '100%', md: '33%' },
                         display: 'flex',
-                        gap: '1.5rem',
+                        gap: { xs: '1rem', md: '1rem', lg: '1.5rem' },
+                        justifyContent: { xs: 'center', md: 'flex-start' },
+                        flexWrap: 'wrap',
                     }}>
 
                         <Box sx={{
                             backgroundColor: 'rgba(71, 56, 138, 0)',
-                            padding: '20px',
-                            width: '2rem',
-                            height: '5vh',
+                            width: { xs: '40px', md: '48px' },
+                            aspectRatio: '1 / 1',
+                            flexShrink: 0,
                             display: 'flex',
                             justifyContent: 'flex-end',
-                            backgroundImage: `url(src/assets/instagram.png)`,
-                            backgroundSize: 'cover',
+                            backgroundImage: `url(${instagram})`,
+                            backgroundSize: 'contain',
                             backgroundPosition: 'center',
                             backgroundRepeat: 'no-repeat',
                         }}>
@@ -71,13 +77,13 @@ function Footer() {
 
                         <Box sx={{
                             backgroundColor: 'rgba(71, 56, 138, 0)',
-                            padding: '20px',
-                            width: '2rem',
-                            height: '5vh',
+                            width: { xs: '40px', md: '48px' },
+                            aspectRatio: '1 / 1',
+                            flexShrink: 0,
                             display: 'flex',
                             justifyContent: 'flex-end',
-                            backgroundImage: `url(src/assets/X.png)`,
-                            backgroundSize: 'cover',
+                            backgroundImage: `url(${X})`,
+                            backgroundSize: 'contain',
                             backgroundPosition: 'center',
                             backgroundRepeat: 'no-repeat',
                         }}>
@@ -85,13 +91,13 @@ function Footer() {
 
                         <Box sx={{
                             backgroundColor: 'rgba(71, 56, 138, 0)',
-                            padding: '20px',
-                            width: '2rem',
-                            height: '5vh',
+                            width: { xs: '40px', md: '48px' },
+                            aspectRatio: '1 / 1',
+                            flexShrink: 0,
                             display: 'flex',
                             justifyContent: 'flex-end',
-                            backgroundImage: `url(src/assets/youtube.png)`,
-                            backgroundSize: 'cover',
+                            backgroundImage: `url(${youtube})`,
+                            backgroundSize: 'contain',
                             backgroundPosition: 'center',
                             backgroundRepeat: 'no-repeat',
                         }}>
@@ -99,13 +105,13 @@ function Footer() {
 
                         <Box sx={{
                             backgroundColor: 'rgba(71, 56, 138, 0)',
-                            padding: '20px',
-                            width: '2rem',
-                            height: '5vh',
+                            width: { xs: '40px', md: '48px' },
+                            aspectRatio: '1 / 1',
+                            flexShrink: 0,
                             display: 'flex',
                             justifyContent: 'flex-end',
-                            backgroundImage: `url(src/assets/pinterest.png)`,
-                            backgroundSize: 'cover',
+                            backgroundImage: `url(${pinterest})`,
+                            backgroundSize: 'contain',
                             backgroundPosition: 'center',
                             backgroundRepeat: 'no-repeat',
                         }}>
@@ -115,11 +121,12 @@ function Footer() {
 
                     <Box sx={{
                         display: 'flex',
-                        width: '33%',
+                        width: { xs: '100%', md: '33%' },
+                        justifyContent: { xs: 'center', md: 'flex-start' },
+                        textAlign: { xs: 'center', md: 'left' },
                     }}>
 
                         <Typography sx={{
-                            fontWeight: '',
                             fontFamily: 'Times New Roman',
                             color: 'white',
                         }}>
