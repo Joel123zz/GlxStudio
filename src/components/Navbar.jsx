@@ -158,8 +158,6 @@ function Navbar() {
                     <MenuItem component={Link} to='/Home' onClick={cerrarMenu}>Inicio</MenuItem>
                     <MenuItem component={Link} to='/SobreMi2' onClick={cerrarMenu}>Sobre mi</MenuItem>
                     <MenuItem component={Link} to='/quienes-somos' onClick={cerrarMenu}>Ilustraciones</MenuItem>
-                    <MenuItem component={Link} to='/proyectos' onClick={cerrarMenu}>Software</MenuItem>
-                    <MenuItem component={Link} to='/tecnologias' onClick={cerrarMenu}>Comentarios</MenuItem>
                     <MenuItem component={Link} to='/contacto' onClick={cerrarMenu}
                         sx={{ color: 'rgb(181, 135, 246)' }}>
                         Hablemos
